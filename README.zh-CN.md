@@ -24,7 +24,7 @@
 
 ## 布局widget
 
-> [行小部件](https://github.com/shaoting0730/Flutter_learn_demo/tree/master/%E5%B8%83%E5%B1%80Widget/rowwidget_demo)<br/>[列小部件](https://github.com/shaoting0730/Flutter_learn_demo/tree/master/%E5%B8%83%E5%B1%80Widget/columnwidget_demo)<br/>[柔性扩展](https://github.com/shaoting0730/Flutter_learn_demo/tree/master/%E5%B8%83%E5%B1%80Widget/flex_expanded_demo)<br/>[包装流](https://mp.weixin.qq.com/s/zCDTPNcUVWrWcbfoBCDv3Q)<br/>
+> [行小部件](https://github.com/shaoting0730/Flutter_learn_demo/tree/master/%E5%B8%83%E5%B1%80Widget/rowwidget_demo)<br/>[列小部件](https://github.com/shaoting0730/Flutter_learn_demo/tree/master/%E5%B8%83%E5%B1%80Widget/columnwidget_demo)<br/>[柔性扩展](https://github.com/shaoting0730/Flutter_learn_demo/tree/master/%E5%B8%83%E5%B1%80Widget/flex_expanded_demo)<br/>[ wrap_flow ](https://mp.weixin.qq.com/s/zCDTPNcUVWrWcbfoBCDv3Q)<br/>
 
 ## 容器widget
 
